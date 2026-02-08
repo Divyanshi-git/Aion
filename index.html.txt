@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Aion</title>
+</head>
+<body>
+
+<h1 id="clock">00:00:00</h1>
+
+<script>
+  setInterval(() => {
+    const now = new Date();
+    document.getElementById("clock").innerText =
+      now.toLocaleTimeString();
+  }, 1000);
+</script>
+
+</body>
+</html>
